@@ -1,1 +1,1 @@
-Ce dossier contient les trois notebooks Python du projet SCI 1402.
+Ce dossier contient les quatre notebooks Python du projet SCI 1402.
