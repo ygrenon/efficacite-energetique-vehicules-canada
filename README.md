@@ -183,7 +183,6 @@ Une synthèse des principaux constats et des limites méthodologiques accompagne
 
 - [Tableau de bord au format PNG](tableau_de_bord/tableau_de_bord.png)
 - [Tableau de bord au format PDF](tableau_de_bord/tableau_de_bord.pdf)
-- [Notebook de génération du tableau de bord](notebooks/04_tableau_de_bord.ipynb)
 
 ## 10. Limites du projet
 
