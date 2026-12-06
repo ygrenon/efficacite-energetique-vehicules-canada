@@ -107,16 +107,16 @@ L'analyse de l'importance des variables par permutation montre également que la
 
 Le projet est organisé en quatre notebooks :
 
-- **[Notebook 01 - Importation, exploration et modélisation initiale](notebooks/01_importation_inspection.ipynb)**  
+- **[Notebook 01 - Importation, exploration et modélisation initiale](notebooks/1402_01_importation_inspection.ipynb)**  
   Importation, inspection, préparation et exploration des données, analyse des corrélations et construction des premiers modèles prédictifs.
 
-- **[Notebook 02 - Modélisation et validation approfondie](notebooks/02_modelisation_validation.ipynb)**  
+- **[Notebook 02 - Modélisation et validation approfondie](notebooks/1402_02_modelisation_validation.ipynb)**  
   Analyse des résidus, étude des erreurs de prédiction et validation chronologique des performances du modèle.
 
-- **[Notebook 03 - Analyses complémentaires et finalisation](notebooks/03_analyses_complementaires.ipynb)**  
+- **[Notebook 03 - Analyses complémentaires et finalisation](notebooks/1402_03_analyses_complementaires.ipynb)**  
   Décomposition des variations de performance, analyses complémentaires, consolidation des résultats et production des fichiers définitifs.
 
-- **[Notebook 04 - Tableau de bord](notebooks/04_tableau_de_bord.ipynb)**  
+- **[Notebook 04 - Tableau de bord](notebooks/1402_04_tableau_de_bord.ipynb)**  
   Préparation des indicateurs, construction du tableau de bord synthétique et exportation aux formats PNG et PDF.
 
 Les dossiers complémentaires contiennent :
