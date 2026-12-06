@@ -8,7 +8,7 @@ l'Université TÉLUQ.
 
 Le tableau de bord présente une synthèse des principaux
 résultats de l'analyse de l'efficacité énergétique des
-véhicules au Canada pour la période 2015–2024.
+véhicules au Canada pour la période 2015-2024.
 
 Il regroupe les résultats de l'analyse exploratoire,
 de la modélisation prédictive et de la validation
@@ -28,7 +28,7 @@ chronologique.
 Le tableau de bord est généré automatiquement à partir
 du notebook suivant :
 
-[04 – Tableau de bord](../notebooks/04_tableau_de_bord.ipynb)
+[04 - Tableau de bord](../notebooks/04_tableau_de_bord.ipynb)
 
 Les indicateurs et les graphiques sont calculés à partir
 des données sources et des modèles prédictifs reproduits
@@ -36,5 +36,5 @@ dans le notebook.
 
 ## Source des données
 
-Ressources naturelles Canada (RNCan) – Cotes de
-consommation de carburant 2015–2024.
+Ressources naturelles Canada (RNCan) - Cotes de
+consommation de carburant 2015-2024.
